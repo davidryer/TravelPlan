@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TravelPlan">
+  <rect x="6" y="10" width="52" height="44" rx="10" fill="#ffffff" stroke="#1c1c1c" stroke-opacity="0.18" />
+  <path d="M18 24h28" stroke="#1c1c1c" stroke-width="4" stroke-linecap="round" stroke-opacity="0.65" />
+  <path d="M18 34h22" stroke="#2b5bff" stroke-width="4" stroke-linecap="round" stroke-opacity="0.9" />
+  <path d="M18 44h16" stroke="#1c1c1c" stroke-width="4" stroke-linecap="round" stroke-opacity="0.35" />
+</svg>
+
